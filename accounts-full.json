@@ -23129,11 +23129,11 @@
         "mentions": []
       }
     ],
-    "scrapedAt": "2026-12-01T06:38:56.015Z",
-    "lastFreeEnrichAt": "2026-12-01T06:38:56.016Z",
+    "scrapedAt": "2026-12-02T13:45:28.189Z",
+    "lastFreeEnrichAt": "2026-12-02T13:45:28.189Z",
     "stats": {
       "totalPosts": 1043,
-      "durationMs": 1803,
+      "durationMs": 15901,
       "isDummy": false,
       "enriched": false,
       "enrichmentSource": "bundled-preservation",
@@ -23142,7 +23142,7 @@
       "enrichedLikeCount": 1013,
       "enrichedViewCount": 407,
       "enrichedCommentCount": 476,
-      "lastEmbedEnrichAt": "2026-12-01T07:08:23.637Z",
+      "lastEmbedEnrichAt": "2026-12-02T14:17:11.435Z",
       "embedEnrichAttempted": 50,
       "embedEnrichUpgraded": 0
     }
@@ -48371,11 +48371,11 @@
         "mentions": []
       }
     ],
-    "scrapedAt": "2026-12-01T06:39:13.735Z",
-    "lastFreeEnrichAt": "2026-12-01T06:39:13.735Z",
+    "scrapedAt": "2026-12-02T13:45:31.004Z",
+    "lastFreeEnrichAt": "2026-12-02T13:45:31.004Z",
     "stats": {
       "totalPosts": 867,
-      "durationMs": 15703,
+      "durationMs": 795,
       "isDummy": false,
       "enriched": false,
       "enrichmentSource": "bundled-preservation",
@@ -48384,7 +48384,7 @@
       "enrichedLikeCount": 861,
       "enrichedViewCount": 421,
       "enrichedCommentCount": 248,
-      "lastEmbedEnrichAt": "2026-12-01T07:10:06.053Z",
+      "lastEmbedEnrichAt": "2026-12-02T14:18:48.447Z",
       "embedEnrichAttempted": 50,
       "embedEnrichUpgraded": 0
     }
@@ -54609,11 +54609,11 @@
         "mentions": []
       }
     ],
-    "scrapedAt": "2026-12-01T06:39:27.612Z",
-    "lastFreeEnrichAt": "2026-12-01T06:39:27.612Z",
+    "scrapedAt": "2026-12-02T13:45:33.812Z",
+    "lastFreeEnrichAt": "2026-12-02T13:45:33.812Z",
     "stats": {
       "totalPosts": 291,
-      "durationMs": 11863,
+      "durationMs": 794,
       "isDummy": false,
       "enriched": false,
       "enrichmentSource": "bundled-preservation",
@@ -54622,7 +54622,7 @@
       "enrichedLikeCount": 285,
       "enrichedViewCount": 124,
       "enrichedCommentCount": 229,
-      "lastEmbedEnrichAt": "2026-12-01T07:11:43.003Z",
+      "lastEmbedEnrichAt": "2026-12-02T14:20:21.618Z",
       "embedEnrichAttempted": 50,
       "embedEnrichUpgraded": 0
     }
@@ -80972,11 +80972,11 @@
         "mentions": []
       }
     ],
-    "scrapedAt": "2026-12-01T06:39:45.245Z",
-    "lastFreeEnrichAt": "2026-12-01T06:39:45.245Z",
+    "scrapedAt": "2026-12-02T13:45:36.641Z",
+    "lastFreeEnrichAt": "2026-12-02T13:45:36.641Z",
     "stats": {
       "totalPosts": 1044,
-      "durationMs": 15629,
+      "durationMs": 824,
       "isDummy": false,
       "enriched": false,
       "enrichmentSource": "bundled-preservation",
@@ -80985,7 +80985,7 @@
       "enrichedLikeCount": 1042,
       "enrichedViewCount": 919,
       "enrichedCommentCount": 625,
-      "lastEmbedEnrichAt": "2026-12-01T07:13:29.275Z",
+      "lastEmbedEnrichAt": "2026-12-02T14:21:58.615Z",
       "embedEnrichAttempted": 50,
       "embedEnrichUpgraded": 0
     }
@@ -81003,15 +81003,15 @@
       "bio": "TikTok Shop is now available on web!",
       "biography": "TikTok Shop is now available on web!",
       "verified": false,
-      "followerCount": 20700,
-      "followingCount": 2,
-      "heartCount": 518600,
+      "followerCount": 20600,
+      "followingCount": 7,
+      "heartCount": 518800,
       "postCount": 556,
       "externalUrl": "",
       "isPrivate": false,
       "signature": "TikTok Shop is now available on web!",
       "videoCount": 556,
-      "localAvatar": "/TITAN/assets/avatars/tt-majangmejeng_.jpeg"
+      "localAvatar": "/TITAN/assets/avatars/tt-majangmejeng_.png"
     },
     "posts": [
       {
@@ -104064,11 +104064,11 @@
         "durationSeconds": 109
       }
     ],
-    "scrapedAt": "2026-12-01T06:40:02.653Z",
-    "lastFreeEnrichAt": "2026-12-01T06:40:02.653Z",
+    "scrapedAt": "2026-12-02T13:46:02.111Z",
+    "lastFreeEnrichAt": "2026-12-02T13:46:02.111Z",
     "stats": {
       "totalPosts": 807,
-      "durationMs": 15306,
+      "durationMs": 23351,
       "isDummy": false,
       "enriched": true,
       "enrichmentSource": "bundled-preservation",
@@ -104086,16 +104086,16 @@
       "nickname": "SYAHFALAH GRIYA AQUILA",
       "fullName": "SYAHFALAH GRIYA AQUILA",
       "avatarUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/c03c5146d05474be62fc5b304f79237a~tplv-tiktokx-cropcenter:1080:1080.webp?dr=9640&refresh_token=dac98403&x-expires=1784836800&x-signature=KyosS3VD4gZ%2FFhOfWRm%2BoXGi1Us%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=2472a6c6&idc=useast8",
-      "bio": "syahfalahproperti",
-      "biography": "syahfalahproperti",
+      "bio": "Company",
+      "biography": "Company",
       "verified": false,
-      "followerCount": 1333,
+      "followerCount": 1335,
       "followingCount": 316,
       "heartCount": 11200,
       "postCount": 418,
       "externalUrl": "",
       "isPrivate": false,
-      "signature": "syahfalahproperti",
+      "signature": "Company",
       "videoCount": 418,
       "localAvatar": "/TITAN/assets/avatars/tt-syahfalahproperti.jpeg"
     },
@@ -120912,16 +120912,16 @@
         "thumbnailUrl": "https://p16-common-sign.tiktokcdn.com/tos-useast2a-p-0037-aiso/oEODGUQ4bAIEn3v6BnVjJeBUODDPeCV1RZKQHH~tplv-tiktokx-origin.image?dr=14575&x-expires=1788202800&x-signature=R%2BBx1mQX8hoJbcMaGH1t2pEiJVQ%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=my2"
       }
     ],
-    "scrapedAt": "2026-12-01T06:41:38.056Z",
-    "lastFreeEnrichAt": "2026-12-01T06:41:38.056Z",
+    "scrapedAt": "2026-12-02T13:46:31.055Z",
+    "lastFreeEnrichAt": "2026-12-02T13:46:31.055Z",
     "stats": {
       "totalPosts": 498,
-      "durationMs": 92377,
+      "durationMs": 25922,
       "isDummy": false,
       "enriched": true,
-      "enrichmentSource": "tikwm-per-video (via DDG-Jina + Bing-Jina)",
-      "newPostsAdded": 1,
-      "metricsUpgraded": 8
+      "enrichmentSource": "bundled-preservation",
+      "newPostsAdded": 0,
+      "metricsUpgraded": 0
     }
   },
   {
@@ -120938,8 +120938,8 @@
       "biography": "TikTok Shop is now available on web!",
       "verified": false,
       "followerCount": 11200,
-      "followingCount": 226,
-      "heartCount": 39300,
+      "followingCount": 225,
+      "heartCount": 39400,
       "postCount": 359,
       "externalUrl": "",
       "isPrivate": false,
@@ -133892,16 +133892,16 @@
         "thumbnailUrl": "https://p16-common-sign.tiktokcdn.com/tos-maliva-p-0068/oYqDfADQQUxBvFR0n2WZKBJEQEHBB97IjleVEo~tplv-tiktokx-origin.image?dr=14575&x-expires=1788202800&x-signature=oWbP6X7tvLoHR0wAwjWbXxONCEw%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=my2"
       }
     ],
-    "scrapedAt": "2026-12-01T06:42:20.846Z",
-    "lastFreeEnrichAt": "2026-12-01T06:42:20.846Z",
+    "scrapedAt": "2026-12-02T13:46:58.289Z",
+    "lastFreeEnrichAt": "2026-12-02T13:46:58.289Z",
     "stats": {
       "totalPosts": 406,
-      "durationMs": 39780,
+      "durationMs": 24223,
       "isDummy": false,
       "enriched": true,
-      "enrichmentSource": "tikwm-per-video (via DDG-Jina + Bing-Jina)",
+      "enrichmentSource": "bundled-preservation",
       "newPostsAdded": 0,
-      "metricsUpgraded": 4
+      "metricsUpgraded": 0
     }
   },
   {
@@ -149540,11 +149540,11 @@
         "thumbnailUrl": "https://p16-common-sign.tiktokcdn.com/tos-maliva-p-0068/ogjwYDPEIQFrBK7fEQlGeJmQtrR1xAAuEICBBm~tplv-tiktokx-origin.image?dr=14575&x-expires=1788202800&x-signature=18tnWtmDjMKSKnmnOjGX9VrzEc0%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=my2"
       }
     ],
-    "scrapedAt": "2026-12-01T06:42:41.544Z",
-    "lastFreeEnrichAt": "2026-12-01T06:42:41.544Z",
+    "scrapedAt": "2026-12-02T13:47:23.899Z",
+    "lastFreeEnrichAt": "2026-12-02T13:47:23.899Z",
     "stats": {
       "totalPosts": 505,
-      "durationMs": 17692,
+      "durationMs": 22605,
       "isDummy": false,
       "enriched": true,
       "enrichmentSource": "bundled-preservation",
@@ -149562,16 +149562,16 @@
       "nickname": "Nisyananda",
       "fullName": "Nisyananda",
       "avatarUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/0258aa84bf39276b055167e3387e92e0~tplv-tiktokx-cropcenter:1080:1080.webp?dr=9640&refresh_token=a6009de3&x-expires=1784703600&x-signature=4lsIzbpbTWQHSK2KlaBZ3TGqeb4%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=2472a6c6&idc=useast8",
-      "bio": "Company",
-      "biography": "Company",
+      "bio": "TikTok Shop is now available on web!",
+      "biography": "TikTok Shop is now available on web!",
       "verified": false,
-      "followerCount": 35900,
+      "followerCount": 35800,
       "followingCount": 16,
-      "heartCount": 372200,
+      "heartCount": 372500,
       "postCount": 166,
       "externalUrl": "",
       "isPrivate": false,
-      "signature": "Company",
+      "signature": "TikTok Shop is now available on web!",
       "videoCount": 166,
       "localAvatar": "/TITAN/assets/avatars/tt-itsnisyananda.jpeg"
     },
@@ -154520,16 +154520,16 @@
         "thumbnailUrl": "https://p16-common-sign.tiktokcdn.com/tos-maliva-p-0068/91719c06458542f9990ccb8224b04e92_1725695759~tplv-tiktokx-origin.image?dr=14575&x-expires=1788199200&x-signature=d3zLi9XBZhaYw1lv9tNFNtKhEOg%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=my2"
       }
     ],
-    "scrapedAt": "2026-12-01T06:44:48.899Z",
-    "lastFreeEnrichAt": "2026-12-01T06:44:48.899Z",
+    "scrapedAt": "2026-12-02T13:47:58.400Z",
+    "lastFreeEnrichAt": "2026-12-02T13:47:58.400Z",
     "stats": {
       "totalPosts": 170,
-      "durationMs": 124349,
+      "durationMs": 31493,
       "isDummy": false,
       "enriched": true,
-      "enrichmentSource": "tikwm-per-video (via DDG-Jina + Bing-Jina)",
+      "enrichmentSource": "bundled-preservation",
       "newPostsAdded": 0,
-      "metricsUpgraded": 14
+      "metricsUpgraded": 0
     }
   }
 ]
