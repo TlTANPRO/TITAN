@@ -23129,11 +23129,11 @@
         "mentions": []
       }
     ],
-    "scrapedAt": "2026-12-10T06:11:59.350Z",
-    "lastFreeEnrichAt": "2026-12-10T06:11:59.350Z",
+    "scrapedAt": "2026-12-11T08:01:10.251Z",
+    "lastFreeEnrichAt": "2026-12-11T08:01:10.251Z",
     "stats": {
       "totalPosts": 1043,
-      "durationMs": 1112,
+      "durationMs": 2200,
       "isDummy": false,
       "enriched": false,
       "enrichmentSource": "bundled-preservation",
@@ -23142,7 +23142,7 @@
       "enrichedLikeCount": 1013,
       "enrichedViewCount": 407,
       "enrichedCommentCount": 476,
-      "lastEmbedEnrichAt": "2026-12-10T06:39:27.173Z",
+      "lastEmbedEnrichAt": "2026-12-11T08:28:45.915Z",
       "embedEnrichAttempted": 50,
       "embedEnrichUpgraded": 0
     }
@@ -48371,11 +48371,11 @@
         "mentions": []
       }
     ],
-    "scrapedAt": "2026-12-10T06:12:02.163Z",
-    "lastFreeEnrichAt": "2026-12-10T06:12:02.163Z",
+    "scrapedAt": "2026-12-11T08:01:27.871Z",
+    "lastFreeEnrichAt": "2026-12-11T08:01:27.871Z",
     "stats": {
       "totalPosts": 867,
-      "durationMs": 793,
+      "durationMs": 15572,
       "isDummy": false,
       "enriched": false,
       "enrichmentSource": "bundled-preservation",
@@ -48384,7 +48384,7 @@
       "enrichedLikeCount": 861,
       "enrichedViewCount": 421,
       "enrichedCommentCount": 248,
-      "lastEmbedEnrichAt": "2026-12-10T06:41:04.968Z",
+      "lastEmbedEnrichAt": "2026-12-11T08:30:24.890Z",
       "embedEnrichAttempted": 50,
       "embedEnrichUpgraded": 0
     }
@@ -54609,11 +54609,11 @@
         "mentions": []
       }
     ],
-    "scrapedAt": "2026-12-10T06:12:20.394Z",
-    "lastFreeEnrichAt": "2026-12-10T06:12:20.394Z",
+    "scrapedAt": "2026-12-11T08:01:31.329Z",
+    "lastFreeEnrichAt": "2026-12-11T08:01:31.329Z",
     "stats": {
       "totalPosts": 291,
-      "durationMs": 16216,
+      "durationMs": 1444,
       "isDummy": false,
       "enriched": false,
       "enrichmentSource": "bundled-preservation",
@@ -54622,7 +54622,7 @@
       "enrichedLikeCount": 285,
       "enrichedViewCount": 124,
       "enrichedCommentCount": 229,
-      "lastEmbedEnrichAt": "2026-12-10T06:42:36.689Z",
+      "lastEmbedEnrichAt": "2026-12-11T08:31:56.514Z",
       "embedEnrichAttempted": 50,
       "embedEnrichUpgraded": 0
     }
@@ -80972,11 +80972,11 @@
         "mentions": []
       }
     ],
-    "scrapedAt": "2026-12-10T06:12:23.201Z",
-    "lastFreeEnrichAt": "2026-12-10T06:12:23.201Z",
+    "scrapedAt": "2026-12-11T08:01:48.922Z",
+    "lastFreeEnrichAt": "2026-12-11T08:01:48.922Z",
     "stats": {
       "totalPosts": 1044,
-      "durationMs": 803,
+      "durationMs": 15590,
       "isDummy": false,
       "enriched": false,
       "enrichmentSource": "bundled-preservation",
@@ -80985,7 +80985,7 @@
       "enrichedLikeCount": 1042,
       "enrichedViewCount": 919,
       "enrichedCommentCount": 625,
-      "lastEmbedEnrichAt": "2026-12-10T06:44:17.346Z",
+      "lastEmbedEnrichAt": "2026-12-11T08:33:34.591Z",
       "embedEnrichAttempted": 50,
       "embedEnrichUpgraded": 0
     }
@@ -81011,9 +81011,36 @@
       "isPrivate": false,
       "signature": "majangmejeng_",
       "videoCount": 556,
-      "localAvatar": "/TITAN/assets/avatars/tt-majangmejeng_.jpeg"
+      "localAvatar": "/TITAN/assets/avatars/tt-majangmejeng_.png"
     },
     "posts": [
+      {
+        "id": "7714954520026942728",
+        "description": "Revitalisasi diapik-apik’i tapi dalan neng nggon liyane lambat respone.😒 📩 Info kolaborasi atau partnership  Hubungi 0822-2566-6497 #majangmejeng #wongmajang #DesemberRM",
+        "caption": "Revitalisasi diapik-apik’i tapi dalan neng nggon liyane lambat respone.😒 📩 Info kolaborasi atau partnership  Hubungi 0822-2566-6497 #majangmejeng #wongmajang #DesemberRM",
+        "createTime": 1796277831,
+        "timestamp": 1796277831000,
+        "coverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/oMEAYIY7xEBFEpLXKHEgBIaRBBRvRAMikiixP~tplv-tiktokx-cropcenter-q:300:400:q70.jpeg?dr=8596&refresh_token=v3_a871f964&x-expires=1797062400&x-signature=tImkQOAYDr6mZtrpu3ck488lMsg%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1d1a97fc&idc=useast5&biz_tag=tt_video&s=AWEME_DETAIL&sc=cover",
+        "videoUrl": "https://www.tiktok.com/@majangmejeng_/video/7714954520026942728",
+        "playCount": 2442,
+        "diggCount": 37,
+        "likeCount": 37,
+        "commentCount": 10,
+        "shareCount": 0,
+        "collectCount": 0,
+        "saveCount": 0,
+        "durationSeconds": 19,
+        "duration": 19,
+        "mediaType": "VIDEO",
+        "hashtags": [
+          "#majangmejeng",
+          "#wongmajang",
+          "#desemberrm"
+        ],
+        "mentions": [],
+        "musicTitle": "original sound - ultramandpencot",
+        "musicAuthor": "RID"
+      },
       {
         "id": "7713450651208076552",
         "description": "Jangan sampai lewatkan OTR kita karena ada promo menarik. Tiket Hiburan Ambyar mulai Rp100.000,  Yuk, langsung pesan sebelum kehabisan! Mumpung harga ambyar amankan tiketmu lewat Agen kami. 📲WhatsApp 0822-5706-0007 📍Stadion Semeru Lumajang 🗓️12 Desember 2026",
@@ -81022,7 +81049,7 @@
         "timestamp": 1795927690000,
         "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/oM0DEBfEFgCorjNceIB4RkAsbRIsFTEWD1I6rL~tplv-tiktokx-cropcenter-q:300:400:q70.jpeg?dr=8596&refresh_token=v3_44f84994&x-expires=1796864400&x-signature=%2Bk9vRKRpOFkI1S6DKRp7tcanBqk%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1d1a97fc&idc=useast5&biz_tag=tt_video&s=AWEME_DETAIL&sc=cover",
         "videoUrl": "https://www.tiktok.com/@majangmejeng_/video/7713450651208076552",
-        "playCount": 80,
+        "playCount": 81,
         "diggCount": 2,
         "likeCount": 2,
         "commentCount": 0,
@@ -81045,11 +81072,11 @@
         "timestamp": 1795787575000,
         "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/oEGtTmeYHsdxWLeIeN5CAh4MIEgDFQvAjj43qA~tplv-tiktokx-cropcenter-q:300:400:q70.jpeg?dr=8596&refresh_token=v3_4d9516ac&x-expires=1796864400&x-signature=Tup%2BBUnAXEnKoW1iI0jQErGtOec%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1d1a97fc&idc=useast5&s=AWEME_DETAIL&sc=cover&biz_tag=tt_video",
         "videoUrl": "https://www.tiktok.com/@majangmejeng_/video/7712848870127963400",
-        "playCount": 6061,
-        "diggCount": 123,
-        "likeCount": 123,
+        "playCount": 6140,
+        "diggCount": 124,
+        "likeCount": 124,
         "commentCount": 0,
-        "shareCount": 27,
+        "shareCount": 28,
         "collectCount": 2,
         "saveCount": 2,
         "durationSeconds": 30,
@@ -81068,10 +81095,10 @@
         "timestamp": 1795664882000,
         "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/ooyhUMfBBaWqGLL8RAre8wserAG2HAmfQA0FRu~tplv-tiktokx-cropcenter-q:300:400:q70.jpeg?dr=8596&refresh_token=v3_7f04ee88&x-expires=1796788800&x-signature=2p5zevo6dYCp1krofq4Lpa6THm8%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1d1a97fc&idc=useast5&s=AWEME_DETAIL&sc=cover&biz_tag=tt_video",
         "videoUrl": "https://www.tiktok.com/@majangmejeng_/video/7712321902827621650",
-        "playCount": 107893,
+        "playCount": 107975,
         "diggCount": 2210,
         "likeCount": 2210,
-        "commentCount": 127,
+        "commentCount": 128,
         "shareCount": 289,
         "collectCount": 141,
         "saveCount": 141,
@@ -81095,7 +81122,7 @@
         "timestamp": 1795184754000,
         "coverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/oogAwQ7QGnXeVFWCAIeHASML7LzCesGRo7eGQA~tplv-tiktokx-cropcenter-q:300:400:q70.jpeg?dr=8596&refresh_token=v3_a55c36f3&x-expires=1796407200&x-signature=uiBxIoEgBzBTY3ehgQA1BZATt48%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1d1a97fc&idc=useast5&biz_tag=tt_video&s=AWEME_DETAIL&sc=cover",
         "videoUrl": "https://www.tiktok.com/@majangmejeng_/video/7710259786356395282",
-        "playCount": 510,
+        "playCount": 511,
         "diggCount": 14,
         "likeCount": 14,
         "commentCount": 0,
@@ -81118,7 +81145,7 @@
         "timestamp": 1794848523000,
         "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/oEer1vtX3ABHCG3iAILk7NQGfetfCwNIGRFH7I~tplv-tiktokx-cropcenter-q:300:400:q70.jpeg?dr=8596&refresh_token=52ed67ec&x-expires=1795910400&x-signature=ElTL32wwZiWvqRwUUVAQEcuxIhY%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1d1a97fc&idc=useast5&s=AWEME_DETAIL&sc=cover&biz_tag=tt_video",
         "videoUrl": "https://www.tiktok.com/@majangmejeng_/video/7708815677683027218",
-        "playCount": 354,
+        "playCount": 356,
         "diggCount": 4,
         "likeCount": 4,
         "commentCount": 0,
@@ -81141,7 +81168,7 @@
         "timestamp": 1794573394000,
         "coverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/o8LAKeAepQxMgCqrA0I7gCQu8fRfzFGwaMNG3W~tplv-tiktokx-cropcenter-q:300:400:q70.jpeg?dr=8596&refresh_token=5faa2631&x-expires=1795651200&x-signature=Swpb5KGnJsu5JJOPPOyaqHIih34%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1d1a97fc&idc=useast5&sc=cover&biz_tag=tt_video&s=AWEME_DETAIL",
         "videoUrl": "https://www.tiktok.com/@majangmejeng_/video/7707634017956285748",
-        "playCount": 418,
+        "playCount": 420,
         "diggCount": 6,
         "likeCount": 6,
         "commentCount": 2,
@@ -81164,7 +81191,7 @@
         "timestamp": 1794411765000,
         "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/ok4M0oLjQPhTgeWAVeeAsMR8zngjCLI6SgDIQ0~tplv-tiktokx-cropcenter-q:300:400:q70.jpeg?dr=8596&refresh_token=bec46cb6&x-expires=1795910400&x-signature=t14mh0uJIKY7F9D4Dr5W9T9%2Fm0o%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1d1a97fc&idc=useast5&biz_tag=tt_video&s=AWEME_DETAIL&sc=cover",
         "videoUrl": "https://www.tiktok.com/@majangmejeng_/video/7706939823063518482",
-        "playCount": 40027,
+        "playCount": 40317,
         "diggCount": 392,
         "likeCount": 392,
         "commentCount": 177,
@@ -81294,7 +81321,7 @@
         "timestamp": 1788067722000,
         "coverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/ocQj74VA3Cxc2RcTGDQQEJLS2NMCeAeOIvIfk4~tplv-tiktokx-cropcenter-q:300:400:q70.jpeg?dr=8596&refresh_token=cf02919d&x-expires=1790107200&x-signature=SrFAxwF9t5jFdKgwoxNemAnP3ZI%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1d1a97fc&idc=useast5&biz_tag=tt_video&s=AWEME_DETAIL&sc=cover",
         "videoUrl": "https://www.tiktok.com/@majangmejeng_/video/7679692356022488327",
-        "playCount": 179651,
+        "playCount": 179653,
         "diggCount": 6654,
         "likeCount": 6654,
         "commentCount": 133,
@@ -82360,7 +82387,7 @@
         "diggCount": 54,
         "likeCount": 54,
         "commentCount": 0,
-        "shareCount": 3,
+        "shareCount": 8,
         "collectCount": 3,
         "saveCount": 3,
         "durationSeconds": 52,
@@ -91860,13 +91887,13 @@
         "timestamp": 1782719771000,
         "coverUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-alisg-p-0037/oAYHwBfEEgQjq5rUCIB3RMArMOIhFXERDfJhHC~tplv-tiktokx-cropcenter-q:300:400:q70.jpeg?dr=9232&refresh_token=88e9503e&x-expires=1784160000&x-signature=ZgFkMcXlExsyN%2Bw7kO0pYkaSLVs%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=132edbea&idc=no1a&biz_tag=tt_video&s=PUBLISH&sc=cover",
         "videoUrl": "https://www.tiktok.com/@majangmejeng_/video/7656715483378470151?_r=1&u_code=0&region=GB&mid=7656715555944172306&preview_pb=0&sharer_language=en&_d=f01k2f098g2m35&share_item_id=7656715483378470151&source=h5_t",
-        "playCount": 269277,
-        "diggCount": 19043,
-        "likeCount": 19043,
+        "playCount": 269339,
+        "diggCount": 19045,
+        "likeCount": 19045,
         "commentCount": 362,
         "shareCount": 1270,
-        "collectCount": 1370,
-        "saveCount": 1370,
+        "collectCount": 1373,
+        "saveCount": 1373,
         "durationSeconds": 34.367,
         "duration": 34.367,
         "mediaType": "VIDEO",
@@ -92197,11 +92224,11 @@
         "timestamp": 1782566751000,
         "coverUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-alisg-p-0037/oUw2fAyF8cJZuEQq5PFfBBgkozJi8mQ0RHD5EN~tplv-tiktokx-cropcenter-q:300:400:q70.jpeg?dr=9232&refresh_token=7f16cf84&x-expires=1784160000&x-signature=4YnbJ4ZGGNEG3iIWH%2B1%2FE8TAap8%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=132edbea&idc=no1a&biz_tag=tt_video&s=PUBLISH&sc=cover",
         "videoUrl": "https://www.tiktok.com/@majangmejeng_/video/7656065866999663879?_r=1&u_code=0&region=US&mid=7656065911611083541&preview_pb=0&sharer_language=en&_d=f01haf2dj62106&share_item_id=7656065866999663879&source=h5_t",
-        "playCount": 1027674,
-        "diggCount": 47242,
-        "likeCount": 47242,
+        "playCount": 1027708,
+        "diggCount": 47244,
+        "likeCount": 47244,
         "commentCount": 691,
-        "shareCount": 3328,
+        "shareCount": 3329,
         "collectCount": 1998,
         "saveCount": 3312,
         "durationSeconds": 93.534,
@@ -98838,7 +98865,7 @@
         "timestamp": 1780632717000,
         "coverUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-alisg-p-0037/ow1E8w3TIVSGAoPCIkyiYAAXBIiJGufHlwQBYi~tplv-tiktokx-cropcenter-q:300:400:q70.jpeg?dr=9232&refresh_token=c79548ea&x-expires=1784160000&x-signature=Mf1zz%2FPfuVF67WKM47Gb%2Bd0JL%2Bs%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=132edbea&idc=no1a&biz_tag=tt_video&s=PUBLISH&sc=cover",
         "videoUrl": "https://www.tiktok.com/@majangmejeng_/video/7647759252190170386?_r=1&u_code=0&region=US&mid=7647759308205787912&preview_pb=0&sharer_language=en&_d=f01mk454f2h37e&share_item_id=7647759252190170386&source=h5_t",
-        "playCount": 23744,
+        "playCount": 23746,
         "diggCount": 733,
         "likeCount": 733,
         "commentCount": 15,
@@ -102730,7 +102757,7 @@
         "timestamp": 1749463992000,
         "coverUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-alisg-p-0037/o8KBINVAB1TB7Y87AAAI6UfnCIAiGsi0wEdIXn~tplv-tiktokx-dmt-logoccm:300:400:tos-alisg-i-0068/o0KBIuGAB12BnTw0AAAI6UfnC2AiGsi0wEmIrn.jpeg?dr=9231&refresh_token=ce309c15&x-expires=1784160000&x-signature=FYWt18n7gWzayPwyDvmBZXGJ6P0%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=132edbea&idc=no1a&biz_tag=tt_video&s=PUBLISH&sc=cover",
         "videoUrl": "https://www.tiktok.com/@majangmejeng_/video/7513890614237302023?_r=1&u_code=0&region=US&mid=7453846444606408705&preview_pb=0&sharer_language=en&_d=f01db4lbgi0e5h&share_item_id=7513890614237302023&source=h5_t",
-        "playCount": 85401,
+        "playCount": 85410,
         "diggCount": 1857,
         "likeCount": 1857,
         "commentCount": 75,
@@ -104210,15 +104237,15 @@
         "durationSeconds": 109
       }
     ],
-    "scrapedAt": "2026-12-10T06:13:36.529Z",
-    "lastFreeEnrichAt": "2026-12-10T06:13:36.529Z",
+    "scrapedAt": "2026-12-11T08:02:54.420Z",
+    "lastFreeEnrichAt": "2026-12-11T08:02:54.421Z",
     "stats": {
-      "totalPosts": 813,
-      "durationMs": 71197,
+      "totalPosts": 814,
+      "durationMs": 63389,
       "isDummy": false,
       "enriched": true,
       "enrichmentSource": "tikwm-per-video (via DDG-Jina + Bing-Jina)",
-      "newPostsAdded": 0,
+      "newPostsAdded": 1,
       "metricsUpgraded": 16
     }
   },
@@ -121058,11 +121085,11 @@
         "thumbnailUrl": "https://p16-common-sign.tiktokcdn.com/tos-useast2a-p-0037-aiso/oEODGUQ4bAIEn3v6BnVjJeBUODDPeCV1RZKQHH~tplv-tiktokx-origin.image?dr=14575&x-expires=1788202800&x-signature=R%2BBx1mQX8hoJbcMaGH1t2pEiJVQ%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=my2"
       }
     ],
-    "scrapedAt": "2026-12-10T06:14:08.008Z",
-    "lastFreeEnrichAt": "2026-12-10T06:14:08.008Z",
+    "scrapedAt": "2026-12-11T08:03:16.647Z",
+    "lastFreeEnrichAt": "2026-12-11T08:03:16.647Z",
     "stats": {
       "totalPosts": 498,
-      "durationMs": 28459,
+      "durationMs": 19208,
       "isDummy": false,
       "enriched": true,
       "enrichmentSource": "bundled-preservation",
@@ -121083,9 +121110,9 @@
       "bio": "Company",
       "biography": "Company",
       "verified": false,
-      "followerCount": 11300,
+      "followerCount": 11400,
       "followingCount": 232,
-      "heartCount": 41200,
+      "heartCount": 41600,
       "postCount": 359,
       "externalUrl": "",
       "isPrivate": false,
@@ -121103,7 +121130,7 @@
         "timestamp": 1796289988000,
         "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/owgbGETGrBdea6w0ADBa4iBEFFVQcQfR4EFJiq~tplv-tiktokx-cropcenter-q:300:400:q70.jpeg?dr=8596&refresh_token=v3_ce35ca2d&x-expires=1796788800&x-signature=AMaRQSWFuuhGIhGnyYhJsTvzBUI%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1d1a97fc&idc=useast5&biz_tag=tt_video&s=AWEME_DETAIL&sc=cover",
         "videoUrl": "https://www.tiktok.com/@ardian.tanah/video/7715006728974241045",
-        "playCount": 2169,
+        "playCount": 2251,
         "diggCount": 18,
         "likeCount": 18,
         "commentCount": 0,
@@ -121132,9 +121159,9 @@
         "timestamp": 1796283154000,
         "coverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/oYZiSwmEIORdJQZQhBFrANoDgOc60BfifREEUj~tplv-tiktokx-cropcenter-q:300:400:q70.jpeg?dr=8596&refresh_token=v3_4b82d1c1&x-expires=1796511600&x-signature=qo43Bf%2F%2F529fGeXeCe%2FMTjCav4o%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1d1a97fc&idc=useast5&s=AWEME_DETAIL&sc=cover&biz_tag=tt_video",
         "videoUrl": "https://www.tiktok.com/@ardian.tanah/video/7714977355596320021",
-        "playCount": 18103,
-        "diggCount": 100,
-        "likeCount": 100,
+        "playCount": 18205,
+        "diggCount": 101,
+        "likeCount": 101,
         "commentCount": 1,
         "shareCount": 7,
         "collectCount": 16,
@@ -121160,9 +121187,9 @@
         "timestamp": 1796175048000,
         "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/oMAbAdXhiiQH2C7FI1iB8MfwIakPwmTjAuPmSI~tplv-tiktokx-cropcenter-q:300:400:q70.jpeg?dr=8596&refresh_token=v3_2e7497b8&x-expires=1796511600&x-signature=HTmgOremkn%2FMdNL2geDC7QJYgnk%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1d1a97fc&idc=useast5&biz_tag=tt_video&s=AWEME_DETAIL&sc=cover",
         "videoUrl": "https://www.tiktok.com/@ardian.tanah/video/7714513047972236565",
-        "playCount": 1782,
-        "diggCount": 14,
-        "likeCount": 14,
+        "playCount": 1875,
+        "diggCount": 15,
+        "likeCount": 15,
         "commentCount": 1,
         "shareCount": 3,
         "collectCount": 2,
@@ -122194,7 +122221,7 @@
         "timestamp": 1785474624000,
         "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/oQsWruoERIrAkUHffdIDazDqnmNFEB2CBg14Lb~tplv-tiktokx-cropcenter-q:300:400:q70.jpeg?dr=8596&refresh_token=ce4cad90&x-expires=1788548400&x-signature=1E7rhrQbl4gD29dNPHiBeY0Qt78%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1d1a97fc&idc=useast5&biz_tag=tt_video&s=AWEME_DETAIL&sc=cover",
         "videoUrl": "https://www.tiktok.com/@ardian.tanah/video/7668555089585687828",
-        "playCount": 660,
+        "playCount": 661,
         "diggCount": 12,
         "likeCount": 12,
         "commentCount": 1,
@@ -134123,16 +134150,16 @@
         "thumbnailUrl": "https://p16-common-sign.tiktokcdn.com/tos-maliva-p-0068/oYqDfADQQUxBvFR0n2WZKBJEQEHBB97IjleVEo~tplv-tiktokx-origin.image?dr=14575&x-expires=1788202800&x-signature=oWbP6X7tvLoHR0wAwjWbXxONCEw%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=my2"
       }
     ],
-    "scrapedAt": "2026-12-10T06:15:06.954Z",
-    "lastFreeEnrichAt": "2026-12-10T06:15:06.954Z",
+    "scrapedAt": "2026-12-11T08:03:49.944Z",
+    "lastFreeEnrichAt": "2026-12-11T08:03:49.944Z",
     "stats": {
       "totalPosts": 409,
-      "durationMs": 55935,
+      "durationMs": 30287,
       "isDummy": false,
       "enriched": true,
       "enrichmentSource": "tikwm-per-video (via DDG-Jina + Bing-Jina)",
       "newPostsAdded": 0,
-      "metricsUpgraded": 6
+      "metricsUpgraded": 4
     }
   },
   {
@@ -149771,11 +149798,11 @@
         "thumbnailUrl": "https://p16-common-sign.tiktokcdn.com/tos-maliva-p-0068/ogjwYDPEIQFrBK7fEQlGeJmQtrR1xAAuEICBBm~tplv-tiktokx-origin.image?dr=14575&x-expires=1788202800&x-signature=18tnWtmDjMKSKnmnOjGX9VrzEc0%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=my2"
       }
     ],
-    "scrapedAt": "2026-12-10T06:15:36.959Z",
-    "lastFreeEnrichAt": "2026-12-10T06:15:36.959Z",
+    "scrapedAt": "2026-12-11T08:04:13.922Z",
+    "lastFreeEnrichAt": "2026-12-11T08:04:13.922Z",
     "stats": {
       "totalPosts": 505,
-      "durationMs": 26998,
+      "durationMs": 20974,
       "isDummy": false,
       "enriched": true,
       "enrichmentSource": "bundled-preservation",
@@ -149798,7 +149825,7 @@
       "verified": false,
       "followerCount": 35800,
       "followingCount": 17,
-      "heartCount": 373800,
+      "heartCount": 374100,
       "postCount": 166,
       "externalUrl": "",
       "isPrivate": false,
@@ -154751,16 +154778,16 @@
         "thumbnailUrl": "https://p16-common-sign.tiktokcdn.com/tos-maliva-p-0068/91719c06458542f9990ccb8224b04e92_1725695759~tplv-tiktokx-origin.image?dr=14575&x-expires=1788199200&x-signature=d3zLi9XBZhaYw1lv9tNFNtKhEOg%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=my2"
       }
     ],
-    "scrapedAt": "2026-12-10T06:16:27.825Z",
-    "lastFreeEnrichAt": "2026-12-10T06:16:27.825Z",
+    "scrapedAt": "2026-12-11T08:04:32.924Z",
+    "lastFreeEnrichAt": "2026-12-11T08:04:32.924Z",
     "stats": {
       "totalPosts": 170,
-      "durationMs": 47857,
+      "durationMs": 15995,
       "isDummy": false,
       "enriched": true,
-      "enrichmentSource": "tikwm-per-video (via DDG-Jina + Bing-Jina)",
+      "enrichmentSource": "bundled-preservation",
       "newPostsAdded": 0,
-      "metricsUpgraded": 14
+      "metricsUpgraded": 0
     }
   }
 ]
