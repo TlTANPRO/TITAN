@@ -23129,11 +23129,11 @@
         "mentions": []
       }
     ],
-    "scrapedAt": "2026-12-12T08:08:55.390Z",
-    "lastFreeEnrichAt": "2026-12-12T08:08:55.390Z",
+    "scrapedAt": "2026-12-14T06:17:21.416Z",
+    "lastFreeEnrichAt": "2026-12-14T06:17:21.416Z",
     "stats": {
       "totalPosts": 1043,
-      "durationMs": 1273,
+      "durationMs": 266,
       "isDummy": false,
       "enriched": false,
       "enrichmentSource": "bundled-preservation",
@@ -23142,7 +23142,7 @@
       "enrichedLikeCount": 1013,
       "enrichedViewCount": 407,
       "enrichedCommentCount": 476,
-      "lastEmbedEnrichAt": "2026-12-12T08:30:35.038Z",
+      "lastEmbedEnrichAt": "2026-12-14T06:35:23.524Z",
       "embedEnrichAttempted": 50,
       "embedEnrichUpgraded": 0
     }
@@ -48542,19 +48542,22 @@
         "mentions": []
       }
     ],
-    "scrapedAt": "2026-12-12T08:08:59.008Z",
-    "lastFreeEnrichAt": "2026-12-12T08:08:59.008Z",
+    "scrapedAt": "2026-12-14T06:17:23.616Z",
+    "lastFreeEnrichAt": "2026-12-14T06:17:23.616Z",
     "stats": {
-      "totalPosts": 877,
-      "durationMs": 1586,
+      "totalPosts": 876,
+      "durationMs": 184,
       "isDummy": false,
-      "enriched": true,
-      "enrichmentSource": "jina-web",
-      "newPostsAdded": 10,
+      "enriched": false,
+      "enrichmentSource": "bundled-preservation",
+      "newPostsAdded": 0,
       "metricsUpgraded": 0,
       "enrichedLikeCount": 861,
       "enrichedViewCount": 421,
-      "enrichedCommentCount": 248
+      "enrichedCommentCount": 248,
+      "lastEmbedEnrichAt": "2026-12-14T06:35:35.799Z",
+      "embedEnrichAttempted": 50,
+      "embedEnrichUpgraded": 0
     }
   },
   {
@@ -54777,11 +54780,11 @@
         "mentions": []
       }
     ],
-    "scrapedAt": "2026-12-12T08:09:02.221Z",
-    "lastFreeEnrichAt": "2026-12-12T08:09:02.221Z",
+    "scrapedAt": "2026-12-14T06:17:25.789Z",
+    "lastFreeEnrichAt": "2026-12-14T06:17:25.789Z",
     "stats": {
       "totalPosts": 291,
-      "durationMs": 1197,
+      "durationMs": 161,
       "isDummy": false,
       "enriched": false,
       "enrichmentSource": "bundled-preservation",
@@ -54790,7 +54793,7 @@
       "enrichedLikeCount": 285,
       "enrichedViewCount": 124,
       "enrichedCommentCount": 229,
-      "lastEmbedEnrichAt": "2026-12-12T08:33:11.116Z",
+      "lastEmbedEnrichAt": "2026-12-14T06:35:47.031Z",
       "embedEnrichAttempted": 50,
       "embedEnrichUpgraded": 0
     }
@@ -81140,11 +81143,11 @@
         "mentions": []
       }
     ],
-    "scrapedAt": "2026-12-12T08:09:05.369Z",
-    "lastFreeEnrichAt": "2026-12-12T08:09:05.369Z",
+    "scrapedAt": "2026-12-14T06:17:27.947Z",
+    "lastFreeEnrichAt": "2026-12-14T06:17:27.947Z",
     "stats": {
       "totalPosts": 1044,
-      "durationMs": 1143,
+      "durationMs": 156,
       "isDummy": false,
       "enriched": false,
       "enrichmentSource": "bundled-preservation",
@@ -81153,7 +81156,7 @@
       "enrichedLikeCount": 1042,
       "enrichedViewCount": 919,
       "enrichedCommentCount": 625,
-      "lastEmbedEnrichAt": "2026-12-12T08:34:50.955Z",
+      "lastEmbedEnrichAt": "2026-12-14T06:35:58.073Z",
       "embedEnrichAttempted": 50,
       "embedEnrichUpgraded": 0
     }
@@ -104405,16 +104408,16 @@
         "durationSeconds": 109
       }
     ],
-    "scrapedAt": "2026-12-12T08:09:56.554Z",
-    "lastFreeEnrichAt": "2026-12-12T08:09:56.554Z",
+    "scrapedAt": "2026-12-14T06:17:33.414Z",
+    "lastFreeEnrichAt": "2026-12-14T06:17:33.415Z",
     "stats": {
       "totalPosts": 814,
-      "durationMs": 49064,
+      "durationMs": 3376,
       "isDummy": false,
       "enriched": true,
-      "enrichmentSource": "tikwm-per-video (via DDG-Jina + Bing-Jina)",
+      "enrichmentSource": "bundled-preservation",
       "newPostsAdded": 0,
-      "metricsUpgraded": 17
+      "metricsUpgraded": 0
     }
   },
   {
@@ -121253,16 +121256,16 @@
         "thumbnailUrl": "https://p16-common-sign.tiktokcdn.com/tos-useast2a-p-0037-aiso/oEODGUQ4bAIEn3v6BnVjJeBUODDPeCV1RZKQHH~tplv-tiktokx-origin.image?dr=14575&x-expires=1788202800&x-signature=R%2BBx1mQX8hoJbcMaGH1t2pEiJVQ%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=my2"
       }
     ],
-    "scrapedAt": "2026-12-12T08:10:23.749Z",
-    "lastFreeEnrichAt": "2026-12-12T08:10:23.749Z",
+    "scrapedAt": "2026-12-14T06:17:39.834Z",
+    "lastFreeEnrichAt": "2026-12-14T06:17:39.834Z",
     "stats": {
       "totalPosts": 498,
-      "durationMs": 24165,
+      "durationMs": 3378,
       "isDummy": false,
       "enriched": true,
-      "enrichmentSource": "tikwm-per-video (via DDG-Jina + Bing-Jina)",
+      "enrichmentSource": "bundled-preservation",
       "newPostsAdded": 0,
-      "metricsUpgraded": 9
+      "metricsUpgraded": 0
     }
   },
   {
@@ -134318,16 +134321,16 @@
         "thumbnailUrl": "https://p16-common-sign.tiktokcdn.com/tos-maliva-p-0068/oYqDfADQQUxBvFR0n2WZKBJEQEHBB97IjleVEo~tplv-tiktokx-origin.image?dr=14575&x-expires=1788202800&x-signature=oWbP6X7tvLoHR0wAwjWbXxONCEw%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=my2"
       }
     ],
-    "scrapedAt": "2026-12-12T08:10:57.685Z",
-    "lastFreeEnrichAt": "2026-12-12T08:10:57.685Z",
+    "scrapedAt": "2026-12-14T06:17:46.240Z",
+    "lastFreeEnrichAt": "2026-12-14T06:17:46.240Z",
     "stats": {
       "totalPosts": 409,
-      "durationMs": 30927,
+      "durationMs": 3395,
       "isDummy": false,
       "enriched": true,
-      "enrichmentSource": "tikwm-per-video (via DDG-Jina + Bing-Jina)",
+      "enrichmentSource": "bundled-preservation",
       "newPostsAdded": 0,
-      "metricsUpgraded": 4
+      "metricsUpgraded": 0
     }
   },
   {
@@ -149966,11 +149969,11 @@
         "thumbnailUrl": "https://p16-common-sign.tiktokcdn.com/tos-maliva-p-0068/ogjwYDPEIQFrBK7fEQlGeJmQtrR1xAAuEICBBm~tplv-tiktokx-origin.image?dr=14575&x-expires=1788202800&x-signature=18tnWtmDjMKSKnmnOjGX9VrzEc0%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=my2"
       }
     ],
-    "scrapedAt": "2026-12-12T08:11:22.772Z",
-    "lastFreeEnrichAt": "2026-12-12T08:11:22.772Z",
+    "scrapedAt": "2026-12-14T06:17:52.602Z",
+    "lastFreeEnrichAt": "2026-12-14T06:17:52.602Z",
     "stats": {
       "totalPosts": 505,
-      "durationMs": 22079,
+      "durationMs": 3355,
       "isDummy": false,
       "enriched": true,
       "enrichmentSource": "bundled-preservation",
@@ -154946,16 +154949,16 @@
         "thumbnailUrl": "https://p16-common-sign.tiktokcdn.com/tos-maliva-p-0068/91719c06458542f9990ccb8224b04e92_1725695759~tplv-tiktokx-origin.image?dr=14575&x-expires=1788199200&x-signature=d3zLi9XBZhaYw1lv9tNFNtKhEOg%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=my2"
       }
     ],
-    "scrapedAt": "2026-12-12T08:12:03.008Z",
-    "lastFreeEnrichAt": "2026-12-12T08:12:03.008Z",
+    "scrapedAt": "2026-12-14T06:17:58.908Z",
+    "lastFreeEnrichAt": "2026-12-14T06:17:58.908Z",
     "stats": {
       "totalPosts": 170,
-      "durationMs": 37227,
+      "durationMs": 3298,
       "isDummy": false,
       "enriched": true,
-      "enrichmentSource": "tikwm-per-video (via DDG-Jina + Bing-Jina)",
+      "enrichmentSource": "bundled-preservation",
       "newPostsAdded": 0,
-      "metricsUpgraded": 14
+      "metricsUpgraded": 0
     }
   }
 ]
