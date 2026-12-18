@@ -23129,11 +23129,11 @@
         "mentions": []
       }
     ],
-    "scrapedAt": "2026-12-17T20:27:45.457Z",
-    "lastFreeEnrichAt": "2026-12-17T20:27:45.457Z",
+    "scrapedAt": "2026-12-18T20:28:14.428Z",
+    "lastFreeEnrichAt": "2026-12-18T20:28:14.428Z",
     "stats": {
       "totalPosts": 1043,
-      "durationMs": 16180,
+      "durationMs": 1086,
       "isDummy": false,
       "enriched": false,
       "enrichmentSource": "bundled-preservation",
@@ -23142,7 +23142,7 @@
       "enrichedLikeCount": 1013,
       "enrichedViewCount": 407,
       "enrichedCommentCount": 476,
-      "lastEmbedEnrichAt": "2026-12-17T20:49:26.441Z",
+      "lastEmbedEnrichAt": "2026-12-18T20:49:04.224Z",
       "embedEnrichAttempted": 50,
       "embedEnrichUpgraded": 0
     }
@@ -48542,11 +48542,11 @@
         "mentions": []
       }
     ],
-    "scrapedAt": "2026-12-17T20:27:49.247Z",
-    "lastFreeEnrichAt": "2026-12-17T20:27:49.247Z",
+    "scrapedAt": "2026-12-18T20:28:17.285Z",
+    "lastFreeEnrichAt": "2026-12-18T20:28:17.285Z",
     "stats": {
       "totalPosts": 876,
-      "durationMs": 1764,
+      "durationMs": 842,
       "isDummy": false,
       "enriched": false,
       "enrichmentSource": "bundled-preservation",
@@ -48555,7 +48555,7 @@
       "enrichedLikeCount": 861,
       "enrichedViewCount": 421,
       "enrichedCommentCount": 248,
-      "lastEmbedEnrichAt": "2026-12-17T20:51:08.160Z",
+      "lastEmbedEnrichAt": "2026-12-18T20:50:48.981Z",
       "embedEnrichAttempted": 50,
       "embedEnrichUpgraded": 0
     }
@@ -54780,11 +54780,11 @@
         "mentions": []
       }
     ],
-    "scrapedAt": "2026-12-17T20:28:08.016Z",
-    "lastFreeEnrichAt": "2026-12-17T20:28:08.016Z",
+    "scrapedAt": "2026-12-18T20:28:20.628Z",
+    "lastFreeEnrichAt": "2026-12-18T20:28:20.628Z",
     "stats": {
       "totalPosts": 291,
-      "durationMs": 16757,
+      "durationMs": 1331,
       "isDummy": false,
       "enriched": false,
       "enrichmentSource": "bundled-preservation",
@@ -54793,7 +54793,7 @@
       "enrichedLikeCount": 285,
       "enrichedViewCount": 124,
       "enrichedCommentCount": 229,
-      "lastEmbedEnrichAt": "2026-12-17T20:52:39.617Z",
+      "lastEmbedEnrichAt": "2026-12-18T20:52:20.498Z",
       "embedEnrichAttempted": 50,
       "embedEnrichUpgraded": 0
     }
@@ -81143,11 +81143,11 @@
         "mentions": []
       }
     ],
-    "scrapedAt": "2026-12-17T20:28:25.554Z",
-    "lastFreeEnrichAt": "2026-12-17T20:28:25.554Z",
+    "scrapedAt": "2026-12-18T20:28:26.642Z",
+    "lastFreeEnrichAt": "2026-12-18T20:28:26.642Z",
     "stats": {
       "totalPosts": 1044,
-      "durationMs": 15534,
+      "durationMs": 4010,
       "isDummy": false,
       "enriched": false,
       "enrichmentSource": "bundled-preservation",
@@ -81156,7 +81156,7 @@
       "enrichedLikeCount": 1042,
       "enrichedViewCount": 919,
       "enrichedCommentCount": 625,
-      "lastEmbedEnrichAt": "2026-12-17T20:54:20.853Z",
+      "lastEmbedEnrichAt": "2026-12-18T20:54:01.949Z",
       "embedEnrichAttempted": 50,
       "embedEnrichUpgraded": 0
     }
@@ -104462,16 +104462,16 @@
         "durationSeconds": 109
       }
     ],
-    "scrapedAt": "2026-12-17T20:28:55.417Z",
-    "lastFreeEnrichAt": "2026-12-17T20:28:55.418Z",
+    "scrapedAt": "2026-12-18T20:28:49.454Z",
+    "lastFreeEnrichAt": "2026-12-18T20:28:49.454Z",
     "stats": {
       "totalPosts": 816,
-      "durationMs": 27734,
+      "durationMs": 20720,
       "isDummy": false,
       "enriched": true,
-      "enrichmentSource": "bundled-preservation",
+      "enrichmentSource": "tikwm-per-video (via DDG-Jina + Bing-Jina)",
       "newPostsAdded": 0,
-      "metricsUpgraded": 0
+      "metricsUpgraded": 1
     }
   },
   {
@@ -104484,16 +104484,16 @@
       "nickname": "SYAHFALAH GRIYA AQUILA",
       "fullName": "SYAHFALAH GRIYA AQUILA",
       "avatarUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/c03c5146d05474be62fc5b304f79237a~tplv-tiktokx-cropcenter:1080:1080.webp?dr=9640&refresh_token=dac98403&x-expires=1784836800&x-signature=KyosS3VD4gZ%2FFhOfWRm%2BoXGi1Us%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=2472a6c6&idc=useast8",
-      "bio": "syahfalahproperti",
-      "biography": "syahfalahproperti",
+      "bio": "Company",
+      "biography": "Company",
       "verified": false,
       "followerCount": 1366,
       "followingCount": 316,
-      "heartCount": 11500,
+      "heartCount": 11600,
       "postCount": 418,
       "externalUrl": "",
       "isPrivate": false,
-      "signature": "syahfalahproperti",
+      "signature": "Company",
       "videoCount": 418,
       "localAvatar": "/TITAN/assets/avatars/tt-syahfalahproperti.jpeg"
     },
@@ -104506,7 +104506,7 @@
         "timestamp": 1795406725000,
         "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/oUMQUQuQgAnaBLwWRFfI7rDBYxAVmEE04fHwJD~tplv-tiktokx-cropcenter-q:300:400:q70.jpeg?dr=8596&refresh_token=1dcf6671&x-expires=1795989600&x-signature=HXAVQ702kjnJd6BtmcMb1CS7B%2F4%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1d1a97fc&idc=useast5&biz_tag=tt_video&s=AWEME_DETAIL&sc=cover",
         "videoUrl": "https://www.tiktok.com/@syahfalahproperti/video/7711213081690443016",
-        "playCount": 340,
+        "playCount": 341,
         "diggCount": 6,
         "likeCount": 6,
         "commentCount": 0,
@@ -104534,7 +104534,7 @@
         "timestamp": 1795259734000,
         "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/owrZUuCQMBDQXAFR6BOQbViLdAEsgWfYvvfDEa~tplv-tiktokx-cropcenter-q:300:400:q70.jpeg?dr=8596&refresh_token=5d16e7b8&x-expires=1796191200&x-signature=rEC%2F3eBEiEHP0G1KQyL6RrlULbY%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1d1a97fc&idc=useast5&biz_tag=tt_video&s=AWEME_DETAIL&sc=cover",
         "videoUrl": "https://www.tiktok.com/@syahfalahproperti/video/7710581780729957640",
-        "playCount": 167,
+        "playCount": 168,
         "diggCount": 1,
         "likeCount": 1,
         "commentCount": 0,
@@ -104562,11 +104562,11 @@
         "timestamp": 1795248150000,
         "coverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/oIBUBNegWYDXcnZBC3FEAeDjIAAjDnkQQifFop~tplv-tiktokx-cropcenter-q:300:400:q70.jpeg?dr=8596&refresh_token=0ea8183c&x-expires=1795910400&x-signature=ck6tmQ6XeSp3mY44E9KPPCzXALM%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1d1a97fc&idc=useast5&biz_tag=tt_video&s=AWEME_DETAIL&sc=cover",
         "videoUrl": "https://www.tiktok.com/@syahfalahproperti/video/7710532048062106898",
-        "playCount": 588,
+        "playCount": 589,
         "diggCount": 7,
         "likeCount": 7,
         "commentCount": 4,
-        "shareCount": 2,
+        "shareCount": 3,
         "collectCount": 0,
         "saveCount": 0,
         "durationSeconds": 33,
@@ -104590,7 +104590,7 @@
         "timestamp": 1795166464000,
         "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/okiasEwiFQBcE99waaCZABRmEQAAiIVAGNYvB~tplv-tiktokx-cropcenter-q:300:400:q70.jpeg?dr=8596&refresh_token=24fe9380&x-expires=1795910400&x-signature=DzOOzJnL6L6qarvrTZwULm%2FFwgE%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1d1a97fc&idc=useast5&biz_tag=tt_video&s=AWEME_DETAIL&sc=cover",
         "videoUrl": "https://www.tiktok.com/@syahfalahproperti/video/7710181232297905426",
-        "playCount": 198,
+        "playCount": 199,
         "diggCount": 5,
         "likeCount": 5,
         "commentCount": 0,
@@ -104702,7 +104702,7 @@
         "timestamp": 1794798363000,
         "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/oQytfABfhcPBxiR0qupQkEUEgIu6Bu9IEb0TiO~tplv-tiktokx-cropcenter-q:300:400:q70.jpeg?dr=8596&refresh_token=cc77b635&x-expires=1795910400&x-signature=4vuzfXszgZL%2FHgxJ7pfJeqRPuK4%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1d1a97fc&idc=useast5&sc=cover&biz_tag=tt_video&s=AWEME_DETAIL",
         "videoUrl": "https://www.tiktok.com/@syahfalahproperti/video/7708600217418927367",
-        "playCount": 191,
+        "playCount": 192,
         "diggCount": 6,
         "likeCount": 6,
         "commentCount": 0,
@@ -113555,7 +113555,7 @@
         "timestamp": 1736134045000,
         "coverUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-alisg-p-0037/ooE7IAAAITovAsBzIiBBf15rXbxCNiAwOAaZBO~tplv-tiktokx-cropcenter-q:300:400:q70.jpeg?dr=9232&refresh_token=ac3676ef&x-expires=1784048400&x-signature=A04PB695r43iueYyv%2F0TT322te8%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=132edbea&idc=no1a&biz_tag=tt_video&s=PUBLISH&sc=cover",
         "videoUrl": "https://www.tiktok.com/@syahfalahproperti/video/7456638907703217426?_r=1&u_code=0&region=US&mid=7456638957439208209&preview_pb=0&sharer_language=en&_d=f019e3cj7jb7k8&share_item_id=7456638907703217426&source=h5_t",
-        "playCount": 7001,
+        "playCount": 7022,
         "diggCount": 88,
         "likeCount": 88,
         "commentCount": 18,
@@ -121310,16 +121310,16 @@
         "thumbnailUrl": "https://p16-common-sign.tiktokcdn.com/tos-useast2a-p-0037-aiso/oEODGUQ4bAIEn3v6BnVjJeBUODDPeCV1RZKQHH~tplv-tiktokx-origin.image?dr=14575&x-expires=1788202800&x-signature=R%2BBx1mQX8hoJbcMaGH1t2pEiJVQ%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=my2"
       }
     ],
-    "scrapedAt": "2026-12-17T20:29:37.064Z",
-    "lastFreeEnrichAt": "2026-12-17T20:29:37.064Z",
+    "scrapedAt": "2026-12-18T20:29:21.506Z",
+    "lastFreeEnrichAt": "2026-12-18T20:29:21.506Z",
     "stats": {
       "totalPosts": 498,
-      "durationMs": 38629,
+      "durationMs": 29036,
       "isDummy": false,
       "enriched": true,
       "enrichmentSource": "tikwm-per-video (via DDG-Jina + Bing-Jina)",
       "newPostsAdded": 0,
-      "metricsUpgraded": 9
+      "metricsUpgraded": 6
     }
   },
   {
@@ -121337,7 +121337,7 @@
       "verified": false,
       "followerCount": 11400,
       "followingCount": 237,
-      "heartCount": 42500,
+      "heartCount": 42600,
       "postCount": 359,
       "externalUrl": "",
       "isPrivate": false,
@@ -121355,7 +121355,7 @@
         "timestamp": 1796289988000,
         "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/owgbGETGrBdea6w0ADBa4iBEFFVQcQfR4EFJiq~tplv-tiktokx-cropcenter-q:300:400:q70.jpeg?dr=8596&refresh_token=v3_ce35ca2d&x-expires=1796788800&x-signature=AMaRQSWFuuhGIhGnyYhJsTvzBUI%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1d1a97fc&idc=useast5&biz_tag=tt_video&s=AWEME_DETAIL&sc=cover",
         "videoUrl": "https://www.tiktok.com/@ardian.tanah/video/7715006728974241045",
-        "playCount": 2514,
+        "playCount": 2549,
         "diggCount": 18,
         "likeCount": 18,
         "commentCount": 0,
@@ -121384,11 +121384,11 @@
         "timestamp": 1796283154000,
         "coverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/oYZiSwmEIORdJQZQhBFrANoDgOc60BfifREEUj~tplv-tiktokx-cropcenter-q:300:400:q70.jpeg?dr=8596&refresh_token=v3_4b82d1c1&x-expires=1796511600&x-signature=qo43Bf%2F%2F529fGeXeCe%2FMTjCav4o%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1d1a97fc&idc=useast5&s=AWEME_DETAIL&sc=cover&biz_tag=tt_video",
         "videoUrl": "https://www.tiktok.com/@ardian.tanah/video/7714977355596320021",
-        "playCount": 29449,
-        "diggCount": 122,
-        "likeCount": 122,
+        "playCount": 36354,
+        "diggCount": 136,
+        "likeCount": 136,
         "commentCount": 2,
-        "shareCount": 16,
+        "shareCount": 21,
         "collectCount": 19,
         "saveCount": 19,
         "durationSeconds": 41,
@@ -121412,7 +121412,7 @@
         "timestamp": 1796175048000,
         "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/oMAbAdXhiiQH2C7FI1iB8MfwIakPwmTjAuPmSI~tplv-tiktokx-cropcenter-q:300:400:q70.jpeg?dr=8596&refresh_token=v3_2e7497b8&x-expires=1796511600&x-signature=HTmgOremkn%2FMdNL2geDC7QJYgnk%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1d1a97fc&idc=useast5&biz_tag=tt_video&s=AWEME_DETAIL&sc=cover",
         "videoUrl": "https://www.tiktok.com/@ardian.tanah/video/7714513047972236565",
-        "playCount": 2082,
+        "playCount": 2105,
         "diggCount": 17,
         "likeCount": 17,
         "commentCount": 1,
@@ -124950,7 +124950,7 @@
         "diggCount": 4069,
         "likeCount": 4069,
         "commentCount": 38,
-        "shareCount": 71,
+        "shareCount": 176,
         "collectCount": 90,
         "saveCount": 90,
         "durationSeconds": 59.49,
@@ -134375,16 +134375,16 @@
         "thumbnailUrl": "https://p16-common-sign.tiktokcdn.com/tos-maliva-p-0068/oYqDfADQQUxBvFR0n2WZKBJEQEHBB97IjleVEo~tplv-tiktokx-origin.image?dr=14575&x-expires=1788202800&x-signature=oWbP6X7tvLoHR0wAwjWbXxONCEw%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=my2"
       }
     ],
-    "scrapedAt": "2026-12-17T20:30:13.309Z",
-    "lastFreeEnrichAt": "2026-12-17T20:30:13.309Z",
+    "scrapedAt": "2026-12-18T20:29:52.810Z",
+    "lastFreeEnrichAt": "2026-12-18T20:29:52.810Z",
     "stats": {
       "totalPosts": 409,
-      "durationMs": 33235,
+      "durationMs": 28296,
       "isDummy": false,
       "enriched": true,
       "enrichmentSource": "tikwm-per-video (via DDG-Jina + Bing-Jina)",
       "newPostsAdded": 0,
-      "metricsUpgraded": 5
+      "metricsUpgraded": 4
     }
   },
   {
@@ -150023,11 +150023,11 @@
         "thumbnailUrl": "https://p16-common-sign.tiktokcdn.com/tos-maliva-p-0068/ogjwYDPEIQFrBK7fEQlGeJmQtrR1xAAuEICBBm~tplv-tiktokx-origin.image?dr=14575&x-expires=1788202800&x-signature=18tnWtmDjMKSKnmnOjGX9VrzEc0%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=my2"
       }
     ],
-    "scrapedAt": "2026-12-17T20:30:44.683Z",
-    "lastFreeEnrichAt": "2026-12-17T20:30:44.683Z",
+    "scrapedAt": "2026-12-18T20:30:12.599Z",
+    "lastFreeEnrichAt": "2026-12-18T20:30:12.599Z",
     "stats": {
       "totalPosts": 505,
-      "durationMs": 28367,
+      "durationMs": 16784,
       "isDummy": false,
       "enriched": true,
       "enrichmentSource": "bundled-preservation",
@@ -150045,8 +150045,8 @@
       "nickname": "Nisyananda",
       "fullName": "Nisyananda",
       "avatarUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/0258aa84bf39276b055167e3387e92e0~tplv-tiktokx-cropcenter:1080:1080.webp?dr=9640&refresh_token=a6009de3&x-expires=1784703600&x-signature=4lsIzbpbTWQHSK2KlaBZ3TGqeb4%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=2472a6c6&idc=useast8",
-      "bio": "itsnisyananda",
-      "biography": "itsnisyananda",
+      "bio": "Company",
+      "biography": "Company",
       "verified": false,
       "followerCount": 36000,
       "followingCount": 17,
@@ -150054,7 +150054,7 @@
       "postCount": 166,
       "externalUrl": "",
       "isPrivate": false,
-      "signature": "itsnisyananda",
+      "signature": "Company",
       "videoCount": 166,
       "localAvatar": "/TITAN/assets/avatars/tt-itsnisyananda.jpeg"
     },
@@ -151052,7 +151052,7 @@
         "diggCount": 74,
         "likeCount": 74,
         "commentCount": 1,
-        "shareCount": 0,
+        "shareCount": 1,
         "collectCount": 5,
         "saveCount": 5,
         "durationSeconds": 32.433,
@@ -151625,7 +151625,7 @@
         "timestamp": 1759562064000,
         "coverUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-maliva-p-0068/osMqyRfDeACEEsGvIVygITQgeLjKZw3LiSIQCE~tplv-tiktokx-cropcenter-q:300:400:q70.jpeg?dr=9232&refresh_token=f3b6666d&x-expires=1784113200&x-signature=fkxXPH5G4%2F5e7yh0O%2FwxBI2wU1w%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=132edbea&idc=no1a&biz_tag=tt_video&s=PUBLISH&sc=cover",
         "videoUrl": "https://www.tiktok.com/@itsnisyananda/video/7557261471852285195?_r=1&u_code=0&region=US&mid=7438187839554128695&preview_pb=0&sharer_language=en&_d=f01b2g7bhd2ad4&share_item_id=7557261471852285195&source=h5_t",
-        "playCount": 306964,
+        "playCount": 306965,
         "diggCount": 2780,
         "likeCount": 2780,
         "commentCount": 93,
@@ -152030,7 +152030,7 @@
         "timestamp": 1751032048000,
         "coverUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-maliva-p-0068/o8aDuAJDoCo4ZXoFEAAqmAIDEBDefX7QdRQOCu~tplv-tiktokx-cropcenter-q:300:400:q70.jpeg?dr=9232&refresh_token=8fcbfa36&x-expires=1784113200&x-signature=69z8BXVEKDOEqCIJX3rPOzctWvw%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=132edbea&idc=no1a&biz_tag=tt_video&s=PUBLISH&sc=cover",
         "videoUrl": "https://www.tiktok.com/@itsnisyananda/video/7520625362892590342?_r=1&u_code=0&region=US&mid=7461960665797446416&preview_pb=0&sharer_language=en&_d=f01d4alkb084j9&share_item_id=7520625362892590342&source=h5_t",
-        "playCount": 40312,
+        "playCount": 40314,
         "diggCount": 799,
         "likeCount": 799,
         "commentCount": 24,
@@ -152575,7 +152575,7 @@
         "timestamp": 1737734520000,
         "coverUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-maliva-p-0068/oEXEBk2JFIA7JRqljIukTfBYuQEvVBDCnEeRzF~tplv-tiktokx-cropcenter-q:300:400:q70.jpeg?dr=9232&refresh_token=4576f47d&x-expires=1784113200&x-signature=z%2BxKZVA79h4I8C%2FPuCMnvmBlGjU%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=132edbea&idc=no1a&biz_tag=tt_video&s=PUBLISH&sc=cover",
         "videoUrl": "https://www.tiktok.com/@itsnisyananda/video/7463512897566690565?_r=1&u_code=0&region=US&mid=7461294691699854086&preview_pb=0&sharer_language=en&_d=f020b5a0c9g5k4&share_item_id=7463512897566690565&source=h5_t",
-        "playCount": 146635,
+        "playCount": 146677,
         "diggCount": 1936,
         "likeCount": 1936,
         "commentCount": 34,
@@ -152636,11 +152636,11 @@
         "timestamp": 1735311711000,
         "coverUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-maliva-p-0068/okWuIz3VtpHiCwF9gAIQs5Cfj5DouiEBAkkA22~tplv-tiktokx-cropcenter-q:300:400:q70.jpeg?dr=9232&refresh_token=0f157265&x-expires=1784113200&x-signature=q2p3pyuZENFKLD7ax8SMIqgPTfo%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=132edbea&idc=no1a&biz_tag=tt_video&s=PUBLISH&sc=cover",
         "videoUrl": "https://www.tiktok.com/@itsnisyananda/video/7453107031042477317?_r=1&u_code=0&region=US&mid=7453107034276367109&preview_pb=0&sharer_language=en&_d=f01hemfg74eej4&share_item_id=7453107031042477317&source=h5_t",
-        "playCount": 6272,
+        "playCount": 6274,
         "diggCount": 80,
         "likeCount": 80,
         "commentCount": 3,
-        "shareCount": 1,
+        "shareCount": 3,
         "collectCount": 8,
         "saveCount": 8,
         "durationSeconds": 26.423,
@@ -152978,7 +152978,7 @@
         "timestamp": 1732537289000,
         "coverUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-maliva-p-0068/oQAAGIAGE7nAecaaxZEBCFRERB8D6QvJTEfBZQ~tplv-tiktokx-cropcenter-q:300:400:q70.jpeg?dr=9232&refresh_token=639ede99&x-expires=1784113200&x-signature=KQ7CbyYFc9xmWPTBLBpt4Xkg5s0%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=132edbea&idc=no1a&s=PUBLISH&sc=cover&biz_tag=tt_video",
         "videoUrl": "https://www.tiktok.com/@itsnisyananda/video/7441190949797088567?_r=1&u_code=0&region=US&mid=7372820786800380678&preview_pb=0&sharer_language=en&_d=f0229233lm6e1m&share_item_id=7441190949797088567&source=h5_t",
-        "playCount": 17939,
+        "playCount": 17940,
         "diggCount": 445,
         "likeCount": 445,
         "commentCount": 18,
@@ -153061,7 +153061,7 @@
         "timestamp": 1732347043000,
         "coverUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-maliva-p-0068/oYfEOCFQlQDVKoIASI8QfGESnDQTRSKBJ1XYCB~tplv-tiktokx-cropcenter-q:300:400:q70.jpeg?dr=9232&refresh_token=3274f6c8&x-expires=1784113200&x-signature=BoHpwXimaHj7kft3JS9I2jcu5dA%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=132edbea&idc=no1a&sc=cover&biz_tag=tt_video&s=PUBLISH",
         "videoUrl": "https://www.tiktok.com/@itsnisyananda/video/7440373837499305272?_r=1&u_code=0&region=US&mid=7440373945306352439&preview_pb=0&sharer_language=en&_d=f0229233lm6e1m&share_item_id=7440373837499305272&source=h5_t",
-        "playCount": 67556,
+        "playCount": 67569,
         "diggCount": 637,
         "likeCount": 637,
         "commentCount": 40,
@@ -153882,7 +153882,7 @@
         "timestamp": 1731573369000,
         "coverUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-maliva-p-0068/owI15hyIeAj6JgkgwCLOAuUGggSbfCJOe2aIEv~tplv-tiktokx-cropcenter-q:300:400:q70.jpeg?dr=9232&refresh_token=eb8a1037&x-expires=1784113200&x-signature=S%2BFb%2FivJQH8prnJqqY1Q5QmL2jM%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=132edbea&idc=no1a&sc=cover&biz_tag=tt_video&s=PUBLISH",
         "videoUrl": "https://www.tiktok.com/@itsnisyananda/video/7437050951929728312?_r=1&u_code=0&region=US&mid=7437050954413017912&preview_pb=0&sharer_language=en&_d=f01jk3be4hj3d4&share_item_id=7437050951929728312&source=h5_t",
-        "playCount": 1881651,
+        "playCount": 1881673,
         "diggCount": 31320,
         "likeCount": 31320,
         "commentCount": 675,
@@ -155003,16 +155003,16 @@
         "thumbnailUrl": "https://p16-common-sign.tiktokcdn.com/tos-maliva-p-0068/91719c06458542f9990ccb8224b04e92_1725695759~tplv-tiktokx-origin.image?dr=14575&x-expires=1788199200&x-signature=d3zLi9XBZhaYw1lv9tNFNtKhEOg%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=my2"
       }
     ],
-    "scrapedAt": "2026-12-17T20:31:36.023Z",
-    "lastFreeEnrichAt": "2026-12-17T20:31:36.023Z",
+    "scrapedAt": "2026-12-18T20:30:57.011Z",
+    "lastFreeEnrichAt": "2026-12-18T20:30:57.011Z",
     "stats": {
       "totalPosts": 170,
-      "durationMs": 48332,
+      "durationMs": 41405,
       "isDummy": false,
       "enriched": true,
       "enrichmentSource": "tikwm-per-video (via DDG-Jina + Bing-Jina)",
       "newPostsAdded": 0,
-      "metricsUpgraded": 14
+      "metricsUpgraded": 13
     }
   }
 ]
